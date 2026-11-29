@@ -2,6 +2,8 @@
 
 CryptoSight is a web application for tracking and analyzing cryptocurrency data. It uses Django for the backend and Celery for running asynchronous background tasks.
 
+See [PROJECT_DOCUMENTATION.md](PROJECT_DOCUMENTATION.md) for a concise overview of the data pipeline, LSTM inference, evaluation, and Django/Celery/Redis architecture.
+
 ## Prerequisites
 
 Before you begin, ensure you have the following installed on your system:
